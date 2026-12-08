@@ -65,7 +65,6 @@ La evaluación final en el conjunto de prueba/validación demostró un comportam
 ## 📸 Pruebas con Imágenes Nuevas
 El sistema incluye una sección interactiva para subir un archivo comprimido (`.zip`) o imágenes individuales para predecir objetos nuevos que nunca vio el modelo, mostrando la clase detectada junto con el porcentaje de confianza.
 
-## Link de las imágenes
-https://drive.google.com/drive/folders/1H_H1th83WPMK_bbNeCPhL6QebMWyy71D
+## imágenes
 * Dataset viene 90 imágenes para el entrenamiento
 * Dataset2 viene  las 15 imágenes para pruebas 
